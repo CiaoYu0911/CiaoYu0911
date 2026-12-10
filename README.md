@@ -4,7 +4,7 @@
 研究方向：在大型語言模型輸出第一個字之前，從內部狀態偵測並攔下越獄攻擊。
 
 AI & Information Security, Fu Jen Catholic University (minor in Information Management) · New Taipei City, Taiwan
-輔仁大學 人工智慧與資訊安全學士學位學程（輔系 資訊管理）· GPA 3.8 / 4.0
+輔仁大學 人工智慧與資訊安全學士學位學程（輔系 資訊管理）· GPA 3.81 / 4.0
 
 > **Open to internships** in AI / security engineering — Summer 2027 through the 2027–28 academic year.
 > 尋找 AI／資安工程實習機會：2027 暑假起至大四整年皆可。
@@ -17,8 +17,8 @@ AI & Information Security, Fu Jen Catholic University (minor in Information Mana
 |---|---|
 | **Black Hat Asia 2027** | Briefings submission, first author, under review｜Briefings 投稿審查中，第一作者 |
 | **2026 Taiwan–France Workshop on Cybersecurity & AI** | Student poster, first author｜學生海報，第一作者 |
-| **CYBERSEC 2027** | Submitted｜已投稿 |
-| **AMEE 2026** | Short Communication accepted, co-author｜摘要獲接受，共同作者 |
+| **CYBERSEC 2027** | Track talk submission, speaker, under review｜分堂議程演講投稿審查中，講者 |
+| **AMEE 2026** | Short Communication presented, co-author｜研討會摘要已發表，共同作者 |
 | **Team lead** | 5-student research team, Prof. Ching-Hao Mao's lab｜五人研究團隊組長 |
 
 ---
@@ -40,7 +40,7 @@ AI & Information Security, Fu Jen Catholic University (minor in Information Mana
 **Output｜成果**
 - *Check Your Lens Before You Guard: Jacobian vs. Logit Lens for Jailbreak Monitoring in an SLM* — student poster, 2026 Taiwan–France Joint Research Workshop on Cybersecurity & AI (first author)
 - *Detecting Jailbreaks Before the First Token: A Hidden-State Guard* — Black Hat Asia 2027 Briefings (first author, under review)
-- CYBERSEC 2027 (submitted)
+- *讓小模型自己帶守門員：邊緣 AI 越獄防護的多模型實測與踩坑紀錄* — CYBERSEC 2027 track talk (speaker, under review)
 
 **Status｜狀態** — Detector evaluation in progress, built on the baseline below. Code is lab-internal.
 偵測器評估進行中，建立在下方的 baseline 之上；程式碼為實驗室內部資料，暫不公開。
@@ -79,8 +79,8 @@ Stage-0 量測 baseline：固定的 JBB-10 測試集、本機執行的 Qwen2.5-0
 **My role｜我的角色** — Built the training and evaluation pipeline and delivered results to the research team.
 負責模型訓練與測試流程，將結果交給研究團隊。
 
-**Output｜成果** — AMEE 2026 Short Communication (co-author).
-AMEE 2026 摘要獲接受（共同作者）。
+**Output｜成果** — AMEE 2026 Short Communication, Vienna (co-author).
+AMEE 2026 研討會摘要已發表（共同作者）。
 
 ---
 

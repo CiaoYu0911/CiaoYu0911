@@ -31,8 +31,8 @@ AI & Information Security, Fu Jen Catholic University (minor in Information Mana
 **Problem｜問題** — Output filters only catch a jailbreak after the model has already started answering.
 輸出端過濾只能在模型開始回答之後才攔截。
 
-**Approach｜做法** — Read the model's internal hidden states *before generation* and decide whether to stop the request. We compared two "lenses" for reading those states (Jacobian lens vs. logit lens) on a small language model.
-在生成之前讀取模型內部的隱藏狀態判斷是否攔截，並在小型語言模型上比較 Jacobian lens 與 logit lens 兩種讀法。
+**Approach｜做法** — Read the model's internal hidden states *before generation* and decide whether to stop the request. We compared two "lenses" for reading those states (Jacobian lens vs. logit lens), then built the guard on raw hidden states and are evaluating it across 7 small open-weight models (≤2B).
+在生成之前讀取模型內部的隱藏狀態判斷是否攔截；比較 Jacobian lens 與 logit lens 兩種讀法後，改以原始隱藏狀態建立守門員，並在 7 個 2B 以下的開源小模型上評估。
 
 **My role｜我的角色** — Team lead: set the research direction, designed the experiments, and wrote the papers as first author.
 擔任組長：訂研究方向、設計實驗，並以第一作者撰寫論文。
